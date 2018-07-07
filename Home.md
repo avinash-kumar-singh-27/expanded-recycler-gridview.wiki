@@ -5,6 +5,7 @@ This lib will be useful in situation where we have a recycler view in grid fashi
 Will be helpful in solution like
 
 [Gridview Expand code](https://stackoverflow.com/q/50903369/1920735)
+
 [Add view between 2 rows Gridview](https://stackoverflow.com/q/17475721/1920735)
 
 Sample :
